@@ -1,5 +1,5 @@
 # NOMI VARIABILI
-set TOP_MODULE "Systolic_FIR_top"
+set TOP_MODULE "Systolic_FIR"
 set PART "xczu28dr-ffvg1517-2-e"
 set TAPS 17
 set SRC_DIR "../RTL"
